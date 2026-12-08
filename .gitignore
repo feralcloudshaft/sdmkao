@@ -1,0 +1,13 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+node_modules/
+.DS_Store
+*.log
+/data/
+/dist/
+/stores/
+contracts/lib/
+contracts/cache/
+contracts/out/
+contracts/broadcast/
+.env
+.env.*
